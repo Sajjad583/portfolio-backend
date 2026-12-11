@@ -2,7 +2,7 @@
   "name": "portfolio-backend",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
+  "type": "commonjs",
   "description": "API for the Sajjad Ahmad portfolio: content, contact requests, Gmail notifications and admin sign-in.",
   "engines": {
     "node": "24.x"
