@@ -26,10 +26,15 @@ async function connectWithFallback() {
 
 /* One shared connection per process. Serverless (Vercel) reuses it across requests on a warm instance. */
 let connecting: Promise<void> | null = null;
+/** Last connection error (shown by /api/health), null once connected. */
+export let lastDbError: string | null = null;
 
 export function connectDb(): Promise<void> {
   if (mongoose.connection.readyState === 1) return Promise.resolve();
-  connecting ??= connectWithFallback().catch((err) => {
+  connecting ??= connectWithFallback().then(() => {
+    lastDbError = null;
+  }).catch((err) => {
+    lastDbError = err instanceof Error ? err.message.slice(0, 200) : String(err);
     connecting = null; /* allow a retry on the next request */
     throw err;
   });

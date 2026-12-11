@@ -8,6 +8,9 @@ const list = (v: string | undefined) =>
     .map((s) => s.trim())
     .filter(Boolean);
 
+/* "admin.example.com" → "https://admin.example.com" */
+const withScheme = (v: unknown) => (typeof v === "string" && v.trim() && !/^https?:\/\//i.test(v.trim()) ? "https://" + v.trim() : v);
+
 const schema = z.object({
   NODE_ENV: z.string().default("development"),
   PORT: z.coerce.number().int().positive().default(4000),
@@ -24,19 +27,32 @@ const schema = z.object({
   GITHUB_CLIENT_ID: z.string().optional(),
   GITHUB_CLIENT_SECRET: z.string().optional(),
   GITHUB_ALLOWED_USERS: z.string().optional(),
-  ADMIN_URL: z.string().url().default("http://localhost:3200"),
+  ADMIN_URL: z.preprocess(withScheme, z.url()).default("http://localhost:3200"),
   SITE_URL: z.string().default("http://localhost:3100"),
   REVALIDATE_SECRET: z.string().optional(),
 });
 
 /* blank values ("NAME=" with nothing after it) count as not set, so defaults apply */
-const raw = Object.fromEntries(Object.entries(process.env).filter(([, v]) => v !== undefined && v.trim() !== ""));
-const parsed = schema.safeParse(raw);
-if (!parsed.success) {
-  console.error("Invalid environment variables:", z.flattenError(parsed.error).fieldErrors);
-  process.exit(1);
+const raw: Record<string, string | undefined> = Object.fromEntries(
+  Object.entries(process.env).filter(([, v]) => v !== undefined && v.trim() !== ""),
+);
+
+/*
+ * Each variable is checked on its own. A bad value never stops the API (on Vercel that would crash every
+ * request); it is logged, replaced by its default, and its NAME is listed in configProblems (shown by /api/health).
+ */
+export const configProblems: string[] = [];
+const out: Record<string, unknown> = {};
+for (const [name, field] of Object.entries(schema.shape) as [string, z.ZodType][]) {
+  const r = field.safeParse(raw[name]);
+  if (r.success) out[name] = r.data;
+  else {
+    configProblems.push(name);
+    console.error(`Environment variable ${name} is invalid (${r.error.issues[0]?.message}); using its default`);
+    out[name] = field.safeParse(undefined).data;
+  }
 }
-const e = parsed.data;
+const e = out as z.infer<typeof schema>;
 const blank = (v?: string) => (v && v.trim() ? v.trim() : undefined);
 
 export const env = {
@@ -63,7 +79,7 @@ export const env = {
   github: { id: blank(e.GITHUB_CLIENT_ID), secret: blank(e.GITHUB_CLIENT_SECRET) },
   githubAllowedUsers: list(e.GITHUB_ALLOWED_USERS).map((login) => login.toLowerCase()),
   adminUrl: e.ADMIN_URL.replace(/\/+$/, ""),
-  siteUrls: list(e.SITE_URL).map((s) => s.replace(/\/+$/, "")),
+  siteUrls: list(e.SITE_URL).map((s) => (withScheme(s) as string).replace(/\/+$/, "")),
   revalidateSecret: blank(e.REVALIDATE_SECRET),
 } as const;
 

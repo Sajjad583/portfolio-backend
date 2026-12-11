@@ -53,8 +53,13 @@ export function createApp() {
     res.json({ name: "portfolio-backend", api: "/api/health" });
   });
   /* make sure MongoDB is connected before any API route (first request on a cold serverless instance) */
-  app.use("/api", apiLimiter, async (_req, _res, next) => {
-    await connectDb();
+  app.use("/api", apiLimiter, async (req, _res, next) => {
+    try {
+      await connectDb();
+    } catch (err) {
+      /* /api/health still answers (and shows the reason); every other route returns a JSON 500 */
+      if (req.path !== "/health") throw err;
+    }
     next();
   }, api);
 
