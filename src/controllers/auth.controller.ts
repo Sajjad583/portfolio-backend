@@ -11,7 +11,9 @@ const callback = (p: "google" | "github") => `${env.adminUrl}/api/auth/${p}/call
 const google = () =>
   authEnabled && env.google.id && env.google.secret ? new Google(env.google.id, env.google.secret, callback("google")) : null;
 const github = () =>
-  authEnabled && env.github.id && env.github.secret ? new GitHub(env.github.id, env.github.secret, callback("github")) : null;
+  authEnabled && env.github.id && env.github.secret && env.githubAllowedUsers.length
+    ? new GitHub(env.github.id, env.github.secret, callback("github"))
+    : null;
 
 const TMP = { httpOnly: true, secure: env.isProd, sameSite: "lax" as const, path: "/api/auth", maxAge: 10 * 60 * 1000 };
 const fail = (res: Response, code: string) => res.redirect(`${env.adminUrl}/login?error=${encodeURIComponent(code)}`);
@@ -69,11 +71,16 @@ export async function githubCallback(req: Request, res: Response) {
     const tokens = await g.validateAuthorizationCode(code);
     const headers = { Authorization: `Bearer ${tokens.accessToken()}`, "User-Agent": "portfolio-admin", Accept: "application/vnd.github+json" };
     const [user, emails] = await Promise.all([
-      fetch("https://api.github.com/user", { headers }).then((r) => r.json() as Promise<{ name?: string; login?: string; avatar_url?: string }>),
+      fetch("https://api.github.com/user", { headers }).then(
+        (r) => r.json() as Promise<{ name?: string; login?: string; avatar_url?: string }>,
+      ),
       fetch("https://api.github.com/user/emails", { headers }).then(
         (r) => r.json() as Promise<{ email: string; verified: boolean; primary: boolean }[]>,
       ),
     ]);
+    if (!user.login || !env.githubAllowedUsers.includes(user.login.toLowerCase())) {
+      return fail(res, "github_not_allowed");
+    }
     const verified = (Array.isArray(emails) ? emails : []).filter((e) => e.verified).map((e) => e.email);
     const email = verified.find((e) => env.adminEmails.includes(e.toLowerCase())) ?? verified[0];
     await finish(req, res, email ? { email, name: user.name || user.login, avatar: user.avatar_url, provider: "github" } : null);
