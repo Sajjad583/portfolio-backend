@@ -1,0 +1,67 @@
+import { createHash } from "node:crypto";
+import { z } from "zod";
+
+/* Every environment variable the API reads, validated once at startup. */
+const list = (v: string | undefined) =>
+  (v ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+const schema = z.object({
+  NODE_ENV: z.enum(["development", "production", "test"]).default("development"),
+  PORT: z.coerce.number().int().positive().default(4000),
+  MONGO_URL: z.string().optional(),
+  MONGO_LEGACY_STRING: z.string().optional(),
+  MONGO_DB_NAME: z.string().default("portfolio"),
+  APP_USER: z.string().optional(),
+  APP_PASSWORD: z.string().optional(),
+  MAIL_TO: z.string().optional(),
+  ADMIN_EMAILS: z.string().optional(),
+  JWT_SECRET: z.string().optional(),
+  GOOGLE_CLIENT_ID: z.string().optional(),
+  GOOGLE_CLIENT_SECRET: z.string().optional(),
+  GITHUB_CLIENT_ID: z.string().optional(),
+  GITHUB_CLIENT_SECRET: z.string().optional(),
+  ADMIN_URL: z.string().url().default("http://localhost:3200"),
+  SITE_URL: z.string().default("http://localhost:3100"),
+  REVALIDATE_SECRET: z.string().optional(),
+});
+
+const parsed = schema.safeParse(process.env);
+if (!parsed.success) {
+  console.error("Invalid environment variables:", z.flattenError(parsed.error).fieldErrors);
+  process.exit(1);
+}
+const e = parsed.data;
+const blank = (v?: string) => (v && v.trim() ? v.trim() : undefined);
+
+export const env = {
+  isProd: e.NODE_ENV === "production",
+  port: e.PORT,
+  /* tried in order: the SRV string first, the legacy (non-SRV) string if SRV DNS lookups fail */
+  mongoUrls: [blank(e.MONGO_URL), blank(e.MONGO_LEGACY_STRING)].filter((v): v is string => Boolean(v)),
+  mongoDbName: e.MONGO_DB_NAME,
+  mail: {
+    user: blank(e.APP_USER),
+    /* Google shows app passwords in groups of four; spaces are not part of it */
+    pass: blank(e.APP_PASSWORD)?.replace(/\s+/g, ""),
+    to: blank(e.MAIL_TO) ?? blank(e.APP_USER),
+  },
+  /* defaults to the Gmail in APP_USER, so no extra setting is needed */
+  adminEmails: (list(e.ADMIN_EMAILS).length ? list(e.ADMIN_EMAILS) : list(e.APP_USER)).map((s) => s.toLowerCase()),
+  /* JWT_SECRET if set; otherwise derived from secrets already in .env (changing them signs the admin out) */
+  jwtSecret:
+    blank(e.JWT_SECRET) ??
+    (blank(e.APP_PASSWORD) && (blank(e.MONGO_URL) ?? blank(e.MONGO_LEGACY_STRING))
+      ? createHash("sha256").update("sa-admin-session:" + e.APP_PASSWORD + ":" + (e.MONGO_URL ?? e.MONGO_LEGACY_STRING)).digest("hex")
+      : undefined),
+  google: { id: blank(e.GOOGLE_CLIENT_ID), secret: blank(e.GOOGLE_CLIENT_SECRET) },
+  github: { id: blank(e.GITHUB_CLIENT_ID), secret: blank(e.GITHUB_CLIENT_SECRET) },
+  adminUrl: e.ADMIN_URL.replace(/\/+$/, ""),
+  siteUrls: list(e.SITE_URL).map((s) => s.replace(/\/+$/, "")),
+  revalidateSecret: blank(e.REVALIDATE_SECRET),
+} as const;
+
+export const mailEnabled = Boolean(env.mail.user && env.mail.pass && env.mail.to);
+export const authEnabled = Boolean(env.jwtSecret && env.jwtSecret.length >= 32 && env.adminEmails.length);

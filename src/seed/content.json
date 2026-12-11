@@ -1,0 +1,822 @@
+{
+  "projects": [
+    {
+      "slug": "cultured-magazine",
+      "name": "Cultured Magazine",
+      "cat": [
+        "migrations",
+        "websites"
+      ],
+      "meta": "Platform migration",
+      "year": "",
+      "where": "Art & culture magazine",
+      "url": "https://culturedmag.com",
+      "dom": "culturedmag.com",
+      "desc": "Moving an established art and culture magazine off a custom-built platform and onto WordPress, without losing a single article, subscriber or membership record.",
+      "tags": [
+        "WordPress",
+        "Migration",
+        "Memberships",
+        "Subscriptions"
+      ]
+    },
+    {
+      "slug": "sales-countdown-timer",
+      "name": "Sales Countdown Timer",
+      "cat": [
+        "plugins"
+      ],
+      "meta": "WooCommerce plugin",
+      "year": "2022",
+      "where": "Addify · WooCommerce Marketplace",
+      "url": "https://woocommerce.com/products/product-sale-countdown",
+      "dom": "woocommerce.com",
+      "desc": "A commercial WooCommerce plugin for Addify that puts a sale countdown and a stock-sold progress bar on product pages, plus the product page that sells it.",
+      "tags": [
+        "WooCommerce",
+        "Plugin",
+        "Product page"
+      ]
+    },
+    {
+      "slug": "guest-address-thank-you",
+      "name": "Guest Address Thank You",
+      "cat": [
+        "plugins"
+      ],
+      "meta": "WooCommerce plugin",
+      "year": "2022",
+      "where": "Addify · Free plugin",
+      "url": "https://addify.store/product/woocommerce-guest-address-thank-you-page",
+      "dom": "addify.store",
+      "desc": "A free WooCommerce plugin for Addify that shows guest shoppers their billing and shipping addresses on the order Thank You page, plus the product page that presents it.",
+      "tags": [
+        "WooCommerce",
+        "Plugin",
+        "Checkout"
+      ]
+    },
+    {
+      "slug": "shop-the-look-pro",
+      "name": "Shop the Look Pro",
+      "cat": [
+        "plugins"
+      ],
+      "meta": "WooCommerce plugin",
+      "year": "2022",
+      "where": "Addify · WooCommerce Marketplace",
+      "url": "https://woocommerce.com/products/shop-the-look-for-woocommerce",
+      "dom": "woocommerce.com",
+      "desc": "A commercial WooCommerce plugin for Addify that lets shoppers buy a whole look (several linked products) straight from one product page, plus the product page that sells it.",
+      "tags": [
+        "WooCommerce",
+        "Plugin",
+        "Bundles"
+      ]
+    },
+    {
+      "slug": "jet-the-agency",
+      "name": "JET The Agency",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Events & exhibits",
+      "year": "2025",
+      "where": "Las Vegas, US",
+      "url": "https://jettheagency.com",
+      "dom": "jettheagency.com",
+      "desc": "A website for a Las Vegas event production company and exhibit house that builds trade-show booths, galas and brand activations for corporate clients.",
+      "tags": [
+        "WordPress build",
+        "Custom theme",
+        "Events"
+      ]
+    },
+    {
+      "slug": "bizcode-tech",
+      "name": "BizCode Tech",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Business automation",
+      "year": "2025",
+      "where": "Canada",
+      "url": "https://bizcodetech.ca",
+      "dom": "bizcodetech.ca",
+      "desc": "A website for a Canadian consultancy that builds AI-driven workflows on tools such as monday.com, Make, Zapier and n8n.",
+      "tags": [
+        "Website",
+        "Automation",
+        "Consultancy"
+      ]
+    },
+    {
+      "slug": "street-soccer",
+      "name": "Street Soccer",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Charity",
+      "year": "2024",
+      "where": "Scotland & London, UK",
+      "url": "https://streetsoccer.org.uk",
+      "dom": "streetsoccer.org.uk",
+      "desc": "A website for a charity that uses football to support vulnerable and disadvantaged people across Scotland and London.",
+      "tags": [
+        "Website",
+        "Charity",
+        "Nonprofit"
+      ]
+    },
+    {
+      "slug": "devprovider",
+      "name": "DevProvider",
+      "cat": [
+        "websites"
+      ],
+      "meta": "IT staff augmentation",
+      "year": "2024",
+      "where": "Remote",
+      "url": "https://www.devprovider.com/",
+      "dom": "devprovider.com",
+      "desc": "A lead-generation website for a company that supplies pre-vetted remote developers, with a three-step \"Price your team\" configurator that shows a live total.",
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "Configurator"
+      ]
+    },
+    {
+      "slug": "new-lanark-mill-hotel",
+      "name": "New Lanark Mill Hotel",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Hospitality",
+      "year": "2024",
+      "where": "Lanarkshire, Scotland",
+      "url": "https://newlanarkhotel.co.uk/",
+      "dom": "newlanarkhotel.co.uk",
+      "desc": "A website for a hotel inside the New Lanark UNESCO World Heritage Site, with rooms, cottages, dining, spa and weddings, and booking tabs that hand guests to Guestline.",
+      "tags": [
+        "WordPress",
+        "Hotel",
+        "Booking widget"
+      ]
+    },
+    {
+      "slug": "golf-hire-ireland",
+      "name": "Golf Hire Ireland",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Rental e-commerce",
+      "year": "2024",
+      "where": "Dublin, Ireland",
+      "url": "https://golfhireireland.com/",
+      "dom": "golfhireireland.com",
+      "desc": "An online booking shop for a golf-club rental company: WooCommerce adapted for date-range rentals, with pickup and drop-off at Dublin Airport.",
+      "tags": [
+        "WooCommerce",
+        "Rentals",
+        "Bookings"
+      ]
+    },
+    {
+      "slug": "predictive-recruitment-partners",
+      "name": "Predictive Recruitment Partners",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Recruitment",
+      "year": "2024",
+      "where": "Australia",
+      "url": "https://predictiverecruitment.partners/",
+      "dom": "predictiverecruitment.partners",
+      "desc": "A website and jobs board for an Australian retained-search firm, with applications that take a cover letter, résumé and a short assessment.",
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "Jobs board"
+      ]
+    },
+    {
+      "slug": "ferrox",
+      "name": "Ferrox",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Scrap metal & alloys",
+      "year": "2026",
+      "where": "Belgium",
+      "url": "https://ferrox.be/",
+      "dom": "ferrox.be",
+      "desc": "A bilingual Dutch and French website for a Belgian scrap metal and high-grade alloys trader that works with businesses, with a page for every material, service and sector pages, and quick requests by form or WhatsApp.",
+      "tags": [
+        "WordPress",
+        "Custom theme",
+        "Multilingual"
+      ]
+    },
+    {
+      "slug": "corptrain",
+      "name": "Corporate Training",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Training & consulting",
+      "year": "2026",
+      "where": "Germany",
+      "url": "https://corptrain.de/",
+      "dom": "corptrain.de",
+      "desc": "A German and English website for a corporate training company, covering negotiation and communication trainings, AI workshops for businesses and negotiation consulting, with a free first-consultation request.",
+      "tags": [
+        "German & English",
+        "Lead generation",
+        "Blog"
+      ]
+    },
+    {
+      "slug": "maverick-barbers",
+      "name": "Maverick Barbers",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Barber studios",
+      "year": "2026",
+      "where": "Canada",
+      "url": "https://maverickbarbers.com/",
+      "dom": "maverickbarbers.com",
+      "desc": "A Shopify website for a Canadian barber studio group with six studios from Toronto to Moncton, with a studio picker for booking, the service menu, barber profiles and an online boutique.",
+      "tags": [
+        "Shopify",
+        "Booking",
+        "Online boutique"
+      ]
+    },
+    {
+      "slug": "ez-living",
+      "name": "EZ Living Home Care",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Home care",
+      "year": "2025",
+      "where": "New York, US",
+      "url": "https://ezlivingny.org/",
+      "dom": "ezlivingny.org",
+      "desc": "A WordPress website for a New York home care agency, with a page for each care service and waiver programme, an eligibility check, a Medicaid guide, locations and a care request form.",
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "Multilingual"
+      ]
+    },
+    {
+      "slug": "smart-print-packaging",
+      "name": "Smart Print Packaging",
+      "cat": [
+        "websites"
+      ],
+      "meta": "Custom packaging",
+      "year": "2026",
+      "where": "USA",
+      "url": "https://smartprintpackaging.com/",
+      "dom": "smartprintpackaging.com",
+      "desc": "A WordPress website for a US custom printed boxes and packaging company, with product pages organised by industry, box style and material, a quick quote form and a five-step ordering guide.",
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "Quote requests"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "wordpress",
+      "n": "01",
+      "title": "WordPress builds",
+      "lead": "Custom themes and Elementor sites, built so your team can edit them without breaking anything.",
+      "get": [
+        "A custom theme or Elementor build, designed around your content",
+        "ACF fields and custom post types so content lives in the right place",
+        "Templates your editors can use without touching code",
+        "Speed, SEO basics and accessibility checked before launch",
+        "A short handover so your team knows how to update it"
+      ],
+      "tags": [
+        "Custom themes",
+        "Elementor",
+        "ACF",
+        "Custom post types"
+      ],
+      "related": "jet-the-agency"
+    },
+    {
+      "id": "plugins",
+      "n": "02",
+      "title": "Plugins & WooCommerce",
+      "lead": "Custom plugins, booking and rental flows, and payment or API integrations for real stores.",
+      "get": [
+        "Custom plugins that do one job well and survive updates",
+        "WooCommerce product, cart and checkout changes",
+        "Booking and rental flows",
+        "Payment gateway and third-party API integrations",
+        "Plugins ready for the WooCommerce Marketplace"
+      ],
+      "tags": [
+        "Custom plugins",
+        "WooCommerce",
+        "Bookings",
+        "Payment gateways"
+      ],
+      "related": "shop-the-look-pro"
+    },
+    {
+      "id": "migrations",
+      "n": "03",
+      "title": "Migrations",
+      "lead": "Content, legacy data, users, memberships and subscriptions moved to WordPress, checked for accuracy.",
+      "get": [
+        "An audit of what exists and where it has to go",
+        "Scripts that move articles, media, users and members",
+        "Memberships and subscriptions carried over intact",
+        "Redirects so old links and search rankings keep working",
+        "Record-by-record checks before the switch"
+      ],
+      "tags": [
+        "Legacy data",
+        "Memberships",
+        "Subscriptions",
+        "Zero data loss"
+      ],
+      "related": "cultured-magazine"
+    },
+    {
+      "id": "security",
+      "n": "04",
+      "title": "Security",
+      "lead": "Penetration tests with clear reports, hardening, 2FA and malware removal for WordPress sites.",
+      "get": [
+        "Penetration tests with a plain-language report",
+        "Hardening, 2FA and access reviews",
+        "Malware clean-up and recovery",
+        "Security plugin and firewall setup",
+        "Ongoing updates and monitoring if you need them"
+      ],
+      "tags": [
+        "Pen testing",
+        "Hardening",
+        "2FA",
+        "Malware removal"
+      ],
+      "related": null,
+      "cta": {
+        "icon": "shield",
+        "title": "Book a security review",
+        "note": "Plain-language report · fixes prioritised"
+      },
+      "image": [
+        "12-security.jpeg",
+        "A sealed safe on a desk, for web security"
+      ]
+    },
+    {
+      "id": "laravel",
+      "n": "05",
+      "title": "Laravel & APIs",
+      "lead": "Laravel REST APIs, back-office tools and integrations that sit beside your WordPress or WooCommerce site.",
+      "get": [
+        "REST APIs designed, documented and versioned",
+        "Admin panels and back-office tools for your team",
+        "Payment, CRM and third-party integrations",
+        "Data flowing cleanly between Laravel and WordPress or WooCommerce",
+        "Tests and a clear handover so others can extend it"
+      ],
+      "tags": [
+        "Laravel",
+        "REST APIs",
+        "Back-office tools",
+        "Integrations"
+      ],
+      "related": null,
+      "cta": {
+        "icon": "code",
+        "title": "Plan your API",
+        "note": "Scope · endpoints · timeline"
+      },
+      "image": [
+        "11-laravel-apis.jpeg",
+        "Connected modules, for Laravel APIs and integrations"
+      ]
+    },
+    {
+      "id": "debugging",
+      "n": "06",
+      "title": "Debugging & fixes",
+      "lead": "White screens, broken layouts, plugin conflicts and PHP errors found, fixed and explained.",
+      "get": [
+        "Error logs and debug output read to find the real cause",
+        "Plugin and theme conflicts isolated on a staging copy",
+        "PHP, JavaScript and database errors fixed",
+        "Checkout, form and email problems traced end to end",
+        "A short note on what broke and how to avoid it next time"
+      ],
+      "tags": [
+        "White screens",
+        "Plugin conflicts",
+        "PHP errors",
+        "Staging fixes"
+      ],
+      "related": null,
+      "cta": {
+        "icon": "bug",
+        "title": "Report a bug",
+        "note": "Send the error · reply within 24 hours"
+      },
+      "image": [
+        "10-debugging-fixes.jpeg",
+        "An open mechanism under inspection, for debugging"
+      ]
+    },
+    {
+      "id": "speed",
+      "n": "07",
+      "title": "Speed optimization",
+      "lead": "Slow WordPress and WooCommerce sites made fast, measured before and after with Core Web Vitals.",
+      "get": [
+        "A speed audit with PageSpeed and Core Web Vitals scores",
+        "Image compression, lazy loading and modern formats",
+        "Caching and CDN set up properly",
+        "Heavy plugins, scripts and database bloat cleaned up",
+        "A before-and-after report with the numbers"
+      ],
+      "tags": [
+        "Core Web Vitals",
+        "Caching",
+        "Image optimisation",
+        "Database cleanup"
+      ],
+      "related": null,
+      "cta": {
+        "icon": "gauge",
+        "title": "Get a speed audit",
+        "note": "Before-and-after scores · Core Web Vitals"
+      },
+      "image": [
+        "09-speed-optimization.jpeg",
+        "A stopwatch, for speed optimization"
+      ]
+    }
+  ],
+  "serviceFaqs": [
+    {
+      "q": "Can you work on a site someone else built?",
+      "a": "Yes. A lot of my work starts with an existing site: a broken plugin, a slow store or a platform that needs to move. I start with a review so you know what you are dealing with before any work begins."
+    },
+    {
+      "q": "Will my team be able to edit the site?",
+      "a": "That is the point. Sites are built with editable templates and clear fields, and every project ends with a short handover."
+    },
+    {
+      "q": "Which time zone are you in?",
+      "a": "Islamabad, GMT+5. I work with clients across time zones, and replies come within 24 hours."
+    },
+    {
+      "q": "Do you only work with WordPress?",
+      "a": "Mostly WordPress and WooCommerce, plus Laravel for APIs and back-office tools that sit next to them."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Book a call on the contact page or send a short brief. You will get a reply within 24 hours."
+    }
+  ],
+  "processSteps": [
+    {
+      "title": "Discovery call",
+      "text": "A short call about the site, the problem and what done looks like."
+    },
+    {
+      "title": "Scope & quote",
+      "text": "A written scope with a fixed quote and a timeline you can plan around."
+    },
+    {
+      "title": "Build & review",
+      "text": "Work happens on a staging site you can click through at every step."
+    },
+    {
+      "title": "Launch & support",
+      "text": "Go-live, a handover for your team, and fixes if anything comes up."
+    }
+  ],
+  "engagements": [
+    {
+      "kicker": "01 · Project",
+      "title": "Fixed scope",
+      "text": "A new site, plugin or migration with a clear brief, a fixed quote and a launch date."
+    },
+    {
+      "kicker": "02 · Retainer",
+      "title": "Monthly hours",
+      "text": "A set number of hours each month for updates, improvements and support."
+    },
+    {
+      "kicker": "03 · Quick fix",
+      "title": "Fix it now",
+      "text": "A broken plugin, a hacked site or an urgent bug, handled as a small one-off job."
+    }
+  ],
+  "experience": [
+    {
+      "year": "2026",
+      "range": "Feb 2026 – Now",
+      "role": "WordPress Developer, Web App Security",
+      "org": "Proto IT Consultants · Pakistan",
+      "description": "Built ChronoMate, a WordPress plugin for scheduling, time tracking and appointments with calendar sync and reminders. Run security assessments and penetration tests, harden WordPress, and handle servers, DNS and Cloudflare."
+    },
+    {
+      "year": "2025",
+      "range": "Aug – Nov 2025",
+      "role": "WordPress Developer",
+      "org": "Markloops · Islamabad",
+      "description": "Custom plugins and themes, LMS builds on LearnDash and Tutor LMS, WooCommerce subscriptions, and migrations between hosts without losing data."
+    },
+    {
+      "year": "2023",
+      "range": "Nov 2023 – Aug 2025",
+      "role": "WordPress & Laravel Developer",
+      "org": "The Right Software · Rawalpindi",
+      "description": "Payment gateway plugins for WooCommerce and Easy Digital Downloads and an AI-based checkout tracking plugin, then Laravel apps from Oct 2024 with REST APIs for product search, carts and quote requests."
+    },
+    {
+      "year": "2022",
+      "range": "Nov 2022 – Oct 2023",
+      "role": "Junior WordPress Developer",
+      "org": "Hammani Tech · Islamabad",
+      "description": "Custom themes from scratch in PHP, HTML, CSS and JavaScript, with custom post types, taxonomies and page templates."
+    },
+    {
+      "year": "2022",
+      "range": "Apr – Sep 2022",
+      "role": "Junior WordPress Developer",
+      "org": "EBridge · Islamabad",
+      "description": "Worked on WooCommerce Marketplace plugins: Sales Countdown Timer, Shop the Look Pro and Guest Address on the Thank You page.",
+      "workSlug": "shop-the-look-pro"
+    },
+    {
+      "year": "2022",
+      "range": "Jan – Mar 2022",
+      "role": "WordPress Developer Intern",
+      "org": "EBridge · Islamabad",
+      "description": "Three months of WordPress plugin development: CRUD features, debugging and fixes alongside senior developers."
+    },
+    {
+      "year": "2018",
+      "range": "2018 – 2022",
+      "role": "BSCS (Honours), Computer Science",
+      "org": "UET Taxila",
+      "description": "Bachelor of Science in Computer Science, University of Engineering & Technology, Taxila. Graduated February 2022 with a CGPA of 3.42 / 4.00."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Artificial Intelligence using Python",
+      "issued": "Nov 2026",
+      "run": [
+        "Aug – Oct 2026"
+      ],
+      "id": "PMSFQKHMK",
+      "pdf": "digiskills-ai-python-2026.pdf"
+    },
+    {
+      "title": "Shopify Development & Dropshipping",
+      "issued": "Nov 2026",
+      "run": [
+        "Aug – Oct 2026"
+      ],
+      "id": "REMTGPMK5",
+      "pdf": "digiskills-shopify-2026.pdf"
+    },
+    {
+      "title": "Oxford ELLT · English Level 7",
+      "issued": "Aug 2026",
+      "run": [
+        "Oxford ELLT Digital · CEFR B2",
+        "Listening 8 · Reading 8"
+      ],
+      "id": "896409"
+    },
+    {
+      "title": "Amal Career-Prep Fellowship",
+      "issued": "Mar 2021",
+      "run": [
+        "Amal Academy · Dec 2020 – Mar 2021",
+        "Graduated with Honours, batch 170 · Best Mega Project Award"
+      ],
+      "links": [
+        {
+          "label": "View post",
+          "href": "https://lnkd.in/p/dNMdfYfU"
+        }
+      ]
+    },
+    {
+      "title": "SEO (Search Engine Optimization)",
+      "issued": "Jun 2020",
+      "run": [
+        "Feb – May 2020"
+      ],
+      "id": "6CMQR44PQ",
+      "pdf": "digiskills-seo-2020.pdf"
+    },
+    {
+      "title": "E-commerce Management",
+      "issued": "Jun 2020",
+      "run": [
+        "Feb – May 2020"
+      ],
+      "id": "TEJKZD5PQ",
+      "pdf": "digiskills-ecommerce-2020.pdf"
+    },
+    {
+      "title": "Digital Marketing",
+      "issued": "Feb 2020",
+      "run": [
+        "Nov 2019 – Feb 2020"
+      ],
+      "id": "8FG2BY7PQ",
+      "pdf": "digiskills-digital-marketing-2020.pdf"
+    },
+    {
+      "title": "Critical Thinking at University",
+      "issued": "Dec 2019",
+      "run": [
+        "University of Leeds · via FutureLearn"
+      ],
+      "links": [
+        {
+          "label": "View certificate",
+          "href": "https://www.futurelearn.com/certificates/0g88779"
+        }
+      ]
+    },
+    {
+      "title": "WordPress",
+      "issued": "Nov 2019",
+      "run": [
+        "Aug – Oct 2019"
+      ],
+      "id": "YZ2PGQMPQ",
+      "pdf": "digiskills-wordpress-2019.pdf"
+    }
+  ],
+  "skills": [
+    {
+      "n": "01",
+      "title": "WordPress",
+      "tags": [
+        "Custom plugins & themes",
+        "Elementor",
+        "ACF",
+        "Custom post types",
+        "Shortcodes & widgets"
+      ]
+    },
+    {
+      "n": "02",
+      "title": "WooCommerce & LMS",
+      "tags": [
+        "WooCommerce",
+        "Payment gateways",
+        "Subscriptions",
+        "LearnDash",
+        "Tutor LMS"
+      ]
+    },
+    {
+      "n": "03",
+      "title": "Laravel & PHP",
+      "tags": [
+        "Laravel",
+        "Eloquent",
+        "REST APIs",
+        "MySQL",
+        "Postman"
+      ]
+    },
+    {
+      "n": "04",
+      "title": "Security",
+      "tags": [
+        "Penetration testing",
+        "SQLi & XSS review",
+        "Hardening & 2FA",
+        "Malware detection",
+        "Incident response"
+      ]
+    },
+    {
+      "n": "05",
+      "title": "Servers & ops",
+      "tags": [
+        "Linux",
+        "cPanel",
+        "DNS & Cloudflare",
+        "SSL",
+        "Git deployments"
+      ]
+    },
+    {
+      "n": "06",
+      "title": "Front end",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CSS",
+        "Bootstrap"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "n": "01",
+      "date": "Dec 2019",
+      "title": "Certificate of Merit & Scholarship",
+      "text": "Ranked in the top 3 of the first semester of my bachelor’s programme, and honoured at the scholarship ceremony at Army Public College of Management & Sciences, Rawalpindi."
+    },
+    {
+      "n": "02",
+      "date": "2017",
+      "title": "PEEF Merit Scholarship",
+      "text": "Awarded the Punjab Educational Endowment Fund merit scholarship, with a certificate presented by the Chief Minister of Punjab for academic achievement."
+    },
+    {
+      "n": "03",
+      "date": "2021",
+      "title": "NUML Open House, AI Showcase",
+      "text": "My project, a brain tumour detection system using deep neural networks, was selected as a standout showcase at NUML Open House 2021."
+    }
+  ],
+  "principles": [
+    {
+      "icon": "layers",
+      "title": "Built to be edited",
+      "text": "Templates and fields your team can use without calling a developer.",
+      "tags": [
+        "Templates",
+        "Custom fields",
+        "Handover"
+      ]
+    },
+    {
+      "icon": "db",
+      "title": "Nothing gets lost",
+      "text": "Data moves are scripted and checked, record by record.",
+      "tags": [
+        "Scripted",
+        "Checked",
+        "Record by record"
+      ]
+    },
+    {
+      "icon": "shield",
+      "title": "Secure by default",
+      "text": "Hardening, 2FA and updates are part of the job, not an extra.",
+      "tags": [
+        "Hardening",
+        "2FA",
+        "Updates"
+      ]
+    },
+    {
+      "icon": "clock",
+      "title": "Clear and on time",
+      "text": "Written updates, honest estimates and a reply within 24 hours.",
+      "tags": [
+        "Written updates",
+        "Estimates",
+        "24h replies"
+      ]
+    }
+  ],
+  "aboutStats": [
+    {
+      "label": "Years shipping",
+      "value": "5"
+    },
+    {
+      "label": "Companies",
+      "value": "5"
+    },
+    {
+      "label": "Live projects",
+      "value": "16"
+    },
+    {
+      "label": "Focus",
+      "value": "WP · Woo · EDD · Laravel",
+      "small": true
+    }
+  ]
+}
