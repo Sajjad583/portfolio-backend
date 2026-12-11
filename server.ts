@@ -1,4 +1,4 @@
-import { createApp } from "./src/app.js";
+import app from "./src/app.js";
 import { authEnabled, env, mailEnabled } from "./src/config/env.js";
 import { connectDb, disconnectDb } from "./src/config/db.js";
 
@@ -8,7 +8,6 @@ import { connectDb, disconnectDb } from "./src/config/db.js";
  * - Your computer / Render / Railway / VPS: connects to MongoDB, then listens on PORT.
  * No top-level await: Vercel may compile this file to CommonJS, where it would crash on start.
  */
-const app = createApp();
 export default app;
 
 if (!process.env.VERCEL) {

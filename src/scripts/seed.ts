@@ -12,7 +12,7 @@ import { ContentItem } from "../models/ContentItem.js";
 
 async function main() {
   const force = process.argv.includes("--force");
-  const snapshot = JSON.parse(readFileSync(join(__dirname, "../seed/content.json"), "utf8")) as Record<string, unknown[]>;
+  const snapshot = JSON.parse(readFileSync(join(process.cwd(), "src/seed/content.json"), "utf8")) as Record<string, unknown[]>;
 
   await connectDb();
   for (const [key, items] of Object.entries(snapshot)) {

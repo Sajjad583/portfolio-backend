@@ -67,3 +67,10 @@ export function createApp() {
   app.use(errorHandler);
   return app;
 }
+
+/*
+ * Vercel auto-detects src/app.ts as the entry file and runs its DEFAULT export, so the ready app is
+ * exported here. server.ts (local / other hosts) imports this same instance.
+ */
+const app = createApp();
+export default app;
