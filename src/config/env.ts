@@ -9,7 +9,7 @@ const list = (v: string | undefined) =>
     .filter(Boolean);
 
 const schema = z.object({
-  NODE_ENV: z.enum(["development", "production", "test"]).default("development"),
+  NODE_ENV: z.string().default("development"),
   PORT: z.coerce.number().int().positive().default(4000),
   MONGO_URL: z.string().optional(),
   MONGO_LEGACY_STRING: z.string().optional(),
@@ -28,7 +28,9 @@ const schema = z.object({
   REVALIDATE_SECRET: z.string().optional(),
 });
 
-const parsed = schema.safeParse(process.env);
+/* blank values ("NAME=" with nothing after it) count as not set, so defaults apply */
+const raw = Object.fromEntries(Object.entries(process.env).filter(([, v]) => v !== undefined && v.trim() !== ""));
+const parsed = schema.safeParse(raw);
 if (!parsed.success) {
   console.error("Invalid environment variables:", z.flattenError(parsed.error).fieldErrors);
   process.exit(1);
@@ -37,7 +39,7 @@ const e = parsed.data;
 const blank = (v?: string) => (v && v.trim() ? v.trim() : undefined);
 
 export const env = {
-  isProd: e.NODE_ENV === "production",
+  isProd: e.NODE_ENV.trim().toLowerCase() === "production",
   port: e.PORT,
   /* tried in order: the SRV string first, the legacy (non-SRV) string if SRV DNS lookups fail */
   mongoUrls: [blank(e.MONGO_URL), blank(e.MONGO_LEGACY_STRING)].filter((v): v is string => Boolean(v)),

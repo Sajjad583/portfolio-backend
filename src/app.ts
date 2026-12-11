@@ -3,6 +3,7 @@ import cookieParser from "cookie-parser";
 import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
+import { connectDb } from "./config/db.js";
 import { env } from "./config/env.js";
 import { errorHandler, notFoundHandler } from "./middleware/errorHandler.js";
 import { apiLimiter } from "./middleware/rateLimits.js";
@@ -23,7 +24,11 @@ export function createApp() {
   app.get("/", (_req, res) => {
     res.json({ name: "portfolio-backend", api: "/api/health" });
   });
-  app.use("/api", apiLimiter, api);
+  /* make sure MongoDB is connected before any API route (first request on a cold serverless instance) */
+  app.use("/api", apiLimiter, async (_req, _res, next) => {
+    await connectDb();
+    next();
+  }, api);
 
   app.use(notFoundHandler);
   app.use(errorHandler);
