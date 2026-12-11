@@ -1,7 +1,21 @@
 import express from "express";
 import cookieParser from "cookie-parser";
 import cors from "cors";
-import * as helmet from "helmet";
+import {
+  contentSecurityPolicy,
+  crossOriginOpenerPolicy,
+  crossOriginResourcePolicy,
+  originAgentCluster,
+  referrerPolicy,
+  strictTransportSecurity,
+  xContentTypeOptions,
+  xDnsPrefetchControl,
+  xDownloadOptions,
+  xFrameOptions,
+  xPermittedCrossDomainPolicies,
+  xPoweredBy,
+  xXssProtection,
+} from "helmet";
 import morgan from "morgan";
 import { connectDb } from "./config/db.js";
 import { env } from "./config/env.js";
@@ -14,7 +28,21 @@ export function createApp() {
   app.set("trust proxy", 1);
   app.disable("x-powered-by");
 
-  app.use(helmet.default());
+  app.use(
+    contentSecurityPolicy(),
+    crossOriginOpenerPolicy(),
+    crossOriginResourcePolicy(),
+    originAgentCluster(),
+    referrerPolicy(),
+    strictTransportSecurity(),
+    xContentTypeOptions(),
+    xDnsPrefetchControl(),
+    xDownloadOptions(),
+    xFrameOptions(),
+    xPermittedCrossDomainPolicies(),
+    xPoweredBy(),
+    xXssProtection(),
+  );
   /* The public site may call the API from the browser (contact form). The admin goes through its own proxy. */
   app.use(cors({ origin: [...env.siteUrls, env.adminUrl], methods: ["GET", "POST"], credentials: false, maxAge: 86400 }));
   app.use(express.json({ limit: "200kb" }));
