@@ -31,8 +31,8 @@ See `.env.example`. `MONGO_URL` is tried first; if the `mongodb+srv` DNS lookup 
 ## Structure
 
 ```
+server.ts                entry (repo root): exported app for Vercel; listen() everywhere else
 src/
-  server.ts              start: connect MongoDB, listen, graceful shutdown
   app.ts                 Express app: helmet, CORS, JSON, cookies, logging, rate limit, routes, errors
   config/                env (validated with zod), db, content collections
   models/                ContentItem, Message (mongoose)
