@@ -1,5 +1,6 @@
 import { Router } from "express";
 import * as content from "../controllers/content.controller.js";
+import * as media from "../controllers/media.controller.js";
 import * as messages from "../controllers/messages.controller.js";
 import { requireAdmin, requireJson } from "../middleware/requireAdmin.js";
 import { validateBody } from "../middleware/validate.js";
@@ -7,7 +8,14 @@ import { createItemSchema, messageStatusSchema, reorderSchema, updateItemSchema 
 
 /* Everything here needs an admin session. */
 export const adminRoutes = Router();
-adminRoutes.use(requireAdmin, requireJson);
+adminRoutes.use(requireAdmin);
+
+/* Cloudinary media library. Upload is multipart, so it sits before the JSON-only rule. */
+adminRoutes.post("/media", media.receiveFile, media.uploadFile);
+
+adminRoutes.use(requireJson);
+adminRoutes.get("/media", media.list);
+adminRoutes.delete("/media", media.remove);
 
 adminRoutes.get("/stats", messages.stats);
 

@@ -18,7 +18,8 @@
         "Migration",
         "Memberships",
         "Subscriptions"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036994/portfolio/images/01-cultured-magazine.jpg"
     },
     {
       "slug": "sales-countdown-timer",
@@ -36,7 +37,8 @@
         "WooCommerce",
         "Plugin",
         "Product page"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036994/portfolio/images/02-sales-countdown-timer.jpg"
     },
     {
       "slug": "guest-address-thank-you",
@@ -54,7 +56,8 @@
         "WooCommerce",
         "Plugin",
         "Checkout"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036995/portfolio/images/03-guest-address-thank-you.jpg"
     },
     {
       "slug": "shop-the-look-pro",
@@ -72,7 +75,8 @@
         "WooCommerce",
         "Plugin",
         "Bundles"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036996/portfolio/images/04-shop-the-look-pro.jpg"
     },
     {
       "slug": "jet-the-agency",
@@ -90,7 +94,8 @@
         "WordPress build",
         "Custom theme",
         "Events"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036996/portfolio/images/05-jet-the-agency.jpg"
     },
     {
       "slug": "bizcode-tech",
@@ -108,7 +113,8 @@
         "Website",
         "Automation",
         "Consultancy"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036997/portfolio/images/06-bizcode-tech.jpg"
     },
     {
       "slug": "street-soccer",
@@ -126,7 +132,8 @@
         "Website",
         "Charity",
         "Nonprofit"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036998/portfolio/images/07-street-soccer.jpg"
     },
     {
       "slug": "devprovider",
@@ -144,7 +151,8 @@
         "WordPress",
         "Elementor",
         "Configurator"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036999/portfolio/images/08-devprovider.jpg"
     },
     {
       "slug": "new-lanark-mill-hotel",
@@ -162,7 +170,8 @@
         "WordPress",
         "Hotel",
         "Booking widget"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036999/portfolio/images/09-new-lanark-mill-hotel.jpg"
     },
     {
       "slug": "golf-hire-ireland",
@@ -180,7 +189,8 @@
         "WooCommerce",
         "Rentals",
         "Bookings"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037001/portfolio/images/10-golf-hire-ireland.jpg"
     },
     {
       "slug": "predictive-recruitment-partners",
@@ -198,7 +208,8 @@
         "WordPress",
         "Elementor",
         "Jobs board"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037003/portfolio/images/11-predictive-recruitment-partners.jpg"
     },
     {
       "slug": "ferrox",
@@ -216,7 +227,8 @@
         "WordPress",
         "Custom theme",
         "Multilingual"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037004/portfolio/images/12-ferrox.jpg"
     },
     {
       "slug": "corptrain",
@@ -234,7 +246,8 @@
         "German & English",
         "Lead generation",
         "Blog"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037006/portfolio/images/13-corptrain.jpg"
     },
     {
       "slug": "maverick-barbers",
@@ -252,7 +265,8 @@
         "Shopify",
         "Booking",
         "Online boutique"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037006/portfolio/images/14-maverick-barbers.jpg"
     },
     {
       "slug": "ez-living",
@@ -270,7 +284,8 @@
         "WordPress",
         "Elementor",
         "Multilingual"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037007/portfolio/images/15-ez-living.jpg"
     },
     {
       "slug": "smart-print-packaging",
@@ -288,7 +303,8 @@
         "WordPress",
         "Elementor",
         "Quote requests"
-      ]
+      ],
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037008/portfolio/images/16-smart-print-packaging.jpg"
     }
   ],
   "services": [
@@ -377,7 +393,7 @@
         "note": "Plain-language report · fixes prioritised"
       },
       "image": [
-        "12-security.jpeg",
+        "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037004/portfolio/images/12-security.jpg",
         "A sealed safe on a desk, for web security"
       ]
     },
@@ -406,7 +422,7 @@
         "note": "Scope · endpoints · timeline"
       },
       "image": [
-        "11-laravel-apis.jpeg",
+        "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037002/portfolio/images/11-laravel-apis.jpg",
         "Connected modules, for Laravel APIs and integrations"
       ]
     },
@@ -435,7 +451,7 @@
         "note": "Send the error · reply within 24 hours"
       },
       "image": [
-        "10-debugging-fixes.jpeg",
+        "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037001/portfolio/images/10-debugging-fixes.jpg",
         "An open mechanism under inspection, for debugging"
       ]
     },
@@ -464,7 +480,7 @@
         "note": "Before-and-after scores · Core Web Vitals"
       },
       "image": [
-        "09-speed-optimization.jpeg",
+        "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037000/portfolio/images/09-speed-optimization.jpg",
         "A stopwatch, for speed optimization"
       ]
     }
@@ -817,6 +833,1052 @@
       "label": "Focus",
       "value": "WP · Woo · EDD · Laravel",
       "small": true
+    }
+  ],
+  "companies": [
+    {
+      "name": "Proto IT Consultants",
+      "site": "https://protogroup.co/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037014/portfolio/images/logos/proto-it-mono.png"
+    },
+    {
+      "name": "Markloops",
+      "site": "https://markloops.com/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037013/portfolio/images/logos/markloops-mono.png"
+    },
+    {
+      "name": "The Right Software",
+      "site": "https://therightsw.com/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037015/portfolio/images/logos/the-right-software-mono.png"
+    },
+    {
+      "name": "Hammani Tech",
+      "site": "https://hammanitech.com/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037011/portfolio/images/logos/hammani-tech-mono.png"
+    },
+    {
+      "name": "Hammani Tech (Pvt.) Ltd.",
+      "site": "https://hammanitech.com/",
+      "logo": ""
+    },
+    {
+      "name": "EBridge",
+      "site": "https://ebridge.com.pk/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037010/portfolio/images/logos/ebridge-mono.png"
+    },
+    {
+      "name": "UET Taxila",
+      "site": "https://www.uettaxila.edu.pk/",
+      "logo": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037016/portfolio/images/logos/uet-taxila-mono.png"
+    }
+  ],
+  "homeRoles": [
+    {
+      "text": "WordPress developer"
+    },
+    {
+      "text": "Laravel developer"
+    },
+    {
+      "text": "plugin builder"
+    },
+    {
+      "text": "WooCommerce specialist"
+    },
+    {
+      "text": "security tester"
+    }
+  ],
+  "homeThoughts": [
+    {
+      "text": "Is this plugin doing one job, or five jobs badly?"
+    },
+    {
+      "text": "Back up first. Then be brave."
+    },
+    {
+      "text": "Somebody's going to edit this page at 2 a.m. Keep it simple for them."
+    },
+    {
+      "text": "A fast site is a polite site."
+    },
+    {
+      "text": "Did I sanitise that input? Checking again."
+    },
+    {
+      "text": "The best bug fix deletes code."
+    },
+    {
+      "text": "WooCommerce checkout: where every millisecond costs money."
+    },
+    {
+      "text": "Staging first. Always staging first."
+    },
+    {
+      "text": "Hooks over hacks. Future me will say thanks."
+    },
+    {
+      "text": "If the client can't update it, I haven't finished it."
+    },
+    {
+      "text": "One more cup of chai, then the migration."
+    },
+    {
+      "text": "Caching fixed it. Now, why was it slow?"
+    },
+    {
+      "text": "Read the error message. Slowly. Out loud if needed."
+    },
+    {
+      "text": "Eloquent is nice, but let me see the SQL it runs."
+    },
+    {
+      "text": "Nonces, capabilities, escaping. Every single time."
+    },
+    {
+      "text": "Good naming saves a meeting."
+    },
+    {
+      "text": "This query runs 400 times per page. Not on my watch."
+    },
+    {
+      "text": "Ship it small, ship it often."
+    },
+    {
+      "text": "Who else touches this? Write it for them."
+    },
+    {
+      "text": "A green checkmark on a backup is the best kind of calm."
+    },
+    {
+      "text": "Is this a feature, or a settings page nobody will open?"
+    },
+    {
+      "text": "Laravel route, controller, tests. Then the coffee."
+    },
+    {
+      "text": "The plugin works. Now make it work on PHP 7.4 too."
+    },
+    {
+      "text": "DNS changes: the slowest part of any launch."
+    },
+    {
+      "text": "Every redirect has a story. Map them all."
+    },
+    {
+      "text": "Old URLs keep their rankings when you move them right."
+    },
+    {
+      "text": "Logs don't lie. People misremember."
+    },
+    {
+      "text": "An API without docs is a riddle."
+    },
+    {
+      "text": "Postman collection saved. Teammates will thank me."
+    },
+    {
+      "text": "Clean code is just respect, written down."
+    },
+    {
+      "text": "Is wp_options autoloading half a megabyte again?"
+    },
+    {
+      "text": "Two-factor on every admin. No exceptions."
+    },
+    {
+      "text": "Let me reproduce it before I fix it."
+    },
+    {
+      "text": "That plugin has 12 settings. The client needs 2."
+    },
+    {
+      "text": "Mobile first, because most visitors are on a phone."
+    },
+    {
+      "text": "If it's not in Git, it didn't happen."
+    },
+    {
+      "text": "Shorter forms, more leads."
+    },
+    {
+      "text": "Did the payment webhook arrive? Retry logic says yes."
+    },
+    {
+      "text": "Accessible markup is just good markup."
+    },
+    {
+      "text": "Small commits, clear messages, calm releases."
+    },
+    {
+      "text": "Every security report ends with how to fix it."
+    },
+    {
+      "text": "A slow admin is still a slow site."
+    },
+    {
+      "text": "Image sizes first, then the fancy optimisations."
+    },
+    {
+      "text": "Uptime is a feature. Nobody notices it until it's gone."
+    },
+    {
+      "text": "Is this custom post type or just a page with ambition?"
+    },
+    {
+      "text": "Ask one more question before writing the code."
+    },
+    {
+      "text": "A good brief saves a week."
+    },
+    {
+      "text": "PHP warnings today are fatal errors tomorrow."
+    },
+    {
+      "text": "The fastest request is the one you never make."
+    },
+    {
+      "text": "Ship the boring, reliable version first."
+    },
+    {
+      "text": "Cloudflare rules: one typo away from an outage."
+    },
+    {
+      "text": "Test the checkout like a real customer would."
+    },
+    {
+      "text": "Migrations done right feel like nothing happened."
+    },
+    {
+      "text": "Readable beats clever."
+    },
+    {
+      "text": "What breaks if this plugin is turned off?"
+    },
+    {
+      "text": "Version numbers matter. Bump them."
+    },
+    {
+      "text": "Islamabad at night: quiet streets, loud keyboards."
+    },
+    {
+      "text": "Every client site deserves the care I'd give my own."
+    },
+    {
+      "text": "Measure it, then optimise it."
+    },
+    {
+      "text": "Leave the codebase cleaner than I found it."
+    }
+  ],
+  "homeBullets": [
+    {
+      "n": "01",
+      "label": "Custom plugins"
+    },
+    {
+      "n": "02",
+      "label": "WooCommerce & EDD"
+    },
+    {
+      "n": "03",
+      "label": "Laravel & APIs"
+    },
+    {
+      "n": "04",
+      "label": "Migrations & security"
+    }
+  ],
+  "homeStats": [
+    {
+      "label": "Years shipping",
+      "value": "5"
+    },
+    {
+      "label": "Companies",
+      "value": "5"
+    },
+    {
+      "label": "Live projects",
+      "value": "16"
+    },
+    {
+      "label": "Focus",
+      "value": "WP · Woo · EDD · Laravel",
+      "small": true
+    }
+  ],
+  "homeServices": [
+    {
+      "href": "/services#wordpress",
+      "title": "WordPress builds",
+      "desc": "Custom themes and Elementor sites, built so your team can edit them without breaking anything.",
+      "tags": [
+        "Custom themes",
+        "Elementor",
+        "ACF",
+        "Custom post types"
+      ],
+      "example": "JET The Agency"
+    },
+    {
+      "href": "/services#plugins",
+      "title": "Plugins & WooCommerce",
+      "desc": "Custom plugins, booking and rental flows, and payment or API integrations for real stores.",
+      "tags": [
+        "Custom plugins",
+        "WooCommerce",
+        "Bookings",
+        "Payment gateways"
+      ],
+      "example": "Shop the Look Pro"
+    },
+    {
+      "href": "/services#migrations",
+      "title": "Migrations",
+      "desc": "Content, legacy data, users, memberships and subscriptions moved to WordPress, checked for accuracy.",
+      "tags": [
+        "Legacy data",
+        "Memberships",
+        "Subscriptions",
+        "Zero data loss"
+      ],
+      "example": "Cultured Magazine"
+    },
+    {
+      "href": "/services#security",
+      "title": "Security & Laravel",
+      "desc": "Penetration tests with clear reports, hardening and malware removal, plus Laravel REST APIs.",
+      "tags": [
+        "Pen testing",
+        "Hardening",
+        "2FA",
+        "Laravel APIs"
+      ],
+      "example": "DevProvider"
+    }
+  ],
+  "homeAiTools": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "tilt": "-5deg"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "tilt": "3deg"
+    },
+    {
+      "id": "openai",
+      "name": "ChatGPT",
+      "tilt": "-2deg"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "tilt": "4deg"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "tilt": "-3deg"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "tilt": "2deg"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "tilt": "-4deg"
+    }
+  ],
+  "homeProjects": [
+    {
+      "title": "Cultured Magazine",
+      "meta": "Platform migration",
+      "desc": "Moving an established art and culture magazine off a custom-built platform and onto WordPress, without losing a single article, subscriber or membership record.",
+      "url": "https://culturedmag.com",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037018/portfolio/images/projects/01-cultured-magazine.jpg",
+      "shotAlt": "Home page of Cultured Magazine",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036994/portfolio/images/01-cultured-magazine.jpg"
+    },
+    {
+      "title": "Sales Countdown Timer",
+      "meta": "WooCommerce plugin · 2022",
+      "desc": "A commercial WooCommerce plugin for Addify that puts a sale countdown and a stock-sold progress bar on product pages, plus the product page that sells it.",
+      "url": "https://woocommerce.com/products/product-sale-countdown",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037018/portfolio/images/projects/02-sales-countdown-timer.jpg",
+      "shotAlt": "Home page of Sales Countdown Timer for WooCommerce",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036994/portfolio/images/02-sales-countdown-timer.jpg"
+    },
+    {
+      "title": "Guest Address Thank You",
+      "meta": "WooCommerce plugin · 2022",
+      "desc": "A free WooCommerce plugin for Addify that shows guest shoppers their billing and shipping addresses on the order Thank You page, plus the product page that presents it.",
+      "url": "https://addify.store/product/woocommerce-guest-address-thank-you-page",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037019/portfolio/images/projects/03-guest-address-thank-you.jpg",
+      "shotAlt": "Home page of Guest Address Thank You Page for WooCommerce",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036995/portfolio/images/03-guest-address-thank-you.jpg"
+    },
+    {
+      "title": "Shop the Look Pro",
+      "meta": "WooCommerce plugin · 2022",
+      "desc": "A commercial WooCommerce plugin for Addify that lets shoppers buy a whole look (several linked products) straight from one product page, plus the product page that sells it.",
+      "url": "https://woocommerce.com/products/shop-the-look-for-woocommerce",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037019/portfolio/images/projects/04-shop-the-look-pro.jpg",
+      "shotAlt": "Home page of Shop the Look Pro for WooCommerce",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036996/portfolio/images/04-shop-the-look-pro.jpg"
+    },
+    {
+      "title": "JET The Agency",
+      "meta": "Events & exhibits · 2025",
+      "desc": "A website for a Las Vegas event production company and exhibit house that builds trade-show booths, galas and brand activations for corporate clients.",
+      "url": "https://jettheagency.com",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037020/portfolio/images/projects/05-jet-the-agency.jpg",
+      "shotAlt": "Home page of JET The Agency",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036996/portfolio/images/05-jet-the-agency.jpg"
+    },
+    {
+      "title": "BizCode Tech",
+      "meta": "Business automation · 2025",
+      "desc": "A website for a Canadian consultancy that builds AI-driven workflows on tools such as monday.com, Make, Zapier and n8n.",
+      "url": "https://bizcodetech.ca",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037021/portfolio/images/projects/06-bizcode-tech.jpg",
+      "shotAlt": "Home page of BizCode Tech",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036997/portfolio/images/06-bizcode-tech.jpg"
+    },
+    {
+      "title": "Street Soccer",
+      "meta": "Charity · 2024",
+      "desc": "A website for a charity that uses football to support vulnerable and disadvantaged people across Scotland and London.",
+      "url": "https://streetsoccer.org.uk",
+      "shot": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037021/portfolio/images/projects/07-street-soccer.jpg",
+      "shotAlt": "Home page of Street Soccer",
+      "cover": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797036998/portfolio/images/07-street-soccer.jpg"
+    }
+  ],
+  "homeSkills": [
+    {
+      "name": "WordPress",
+      "path": "M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"
+    },
+    {
+      "name": "WooCommerce",
+      "path": "M.754 9.58a.754.754 0 00-.754.758v2.525c0 .42.339.758.758.758h3.135l1.431.799-.326-.799h2.373a.757.757 0 00.758-.758v-2.525a.757.757 0 00-.758-.758H.754zm2.709.445h.03c.065.001.124.023.179.067a.26.26 0 01.103.19.29.29 0 01-.033.16c-.13.239-.236.64-.322 1.199-.083.541-.114.965-.094 1.267a.392.392 0 01-.039.219.213.213 0 01-.176.12c-.086.006-.177-.034-.263-.124-.31-.316-.555-.788-.735-1.416-.216.425-.375.744-.478.957-.196.376-.363.568-.502.578-.09.007-.166-.069-.233-.228-.17-.436-.352-1.277-.548-2.524a.297.297 0 01.054-.222c.047-.064.116-.095.21-.102.169-.013.265.065.288.238.103.695.217 1.284.336 1.766l.727-1.387c.066-.126.15-.192.25-.199.146-.01.237.083.273.28.083.441.188.817.315 1.136.086-.844.233-1.453.44-1.828a.255.255 0 01.218-.147zm1.293.36c.056 0 .116.006.18.02.232.05.411.177.53.386.107.18.161.395.161.654 0 .343-.087.654-.26.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.158-.659c0-.342.085-.655.258-.937.202-.333.462-.498.78-.498zm2.084 0c.056 0 .116.006.18.02.236.05.411.177.53.386.107.18.16.395.16.654 0 .343-.086.654-.259.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.16-.659c0-.342.087-.655.26-.937.202-.333.462-.498.78-.498zm4.437.047c-.305 0-.546.102-.718.304-.173.203-.256.49-.256.856 0 .395.086.697.256.906.17.21.418.316.744.316.315 0 .559-.107.728-.316.17-.21.256-.504.256-.883s-.087-.673-.26-.879c-.176-.202-.424-.304-.75-.304zm-1.466.002a1.13 1.13 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.505.336.861.336.103 0 .22-.016.346-.052v-.54c-.117.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm12.414 0a1.135 1.135 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.506.336.861.336.103 0 .22-.016.346-.052v-.54c-.116.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm-9.598.06l-.29 2.264h.579l.156-1.559.395 1.559h.412l.379-1.555.164 1.555h.603l-.304-2.264h-.791l-.12.508c-.03.13-.06.264-.087.4l-.067.352a29.97 29.97 0 00-.258-1.26h-.771zm2.768 0l-.29 2.264h.579l.156-1.559.396 1.559h.412l.375-1.555.165 1.555h.603l-.305-2.264h-.789l-.119.508c-.03.13-.06.264-.086.4l-.066.352c-.063-.352-.15-.771-.26-1.26h-.771zm3.988 0v2.264h.611v-1.031h.012l.494 1.03h.645l-.489-1.019a.61.61 0 00.37-.552.598.598 0 00-.25-.506c-.167-.123-.394-.186-.68-.186h-.713zm3.377 0v2.264H24v-.483h-.63v-.414h.54v-.468h-.54v-.416h.626v-.483H22.76zm-4.793.004v2.264h1.24v-.483h-.627v-.416h.541v-.468h-.54v-.415h.622v-.482h-1.236zm2.025.432c.146.003.25.025.313.072.063.046.091.12.091.227 0 .156-.135.236-.404.24v-.54zm-15.22.011c-.104 0-.205.069-.301.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.016-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm2.083 0c-.103 0-.204.069-.3.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.013-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm4.428.006c.233 0 .354.218.354.66-.004.273-.038.46-.098.553a.293.293 0 01-.262.139.266.266 0 01-.242-.139c-.056-.093-.084-.28-.084-.562 0-.436.11-.65.332-.65Z"
+    },
+    {
+      "name": "Laravel",
+      "path": "M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"
+    },
+    {
+      "name": "PHP",
+      "path": "M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"
+    },
+    {
+      "name": "MySQL",
+      "path": "M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"
+    },
+    {
+      "name": "Elementor",
+      "path": "M12 0C5.372 0 0 5.372 0 12c0 6.626 5.372 12 12 12s12-5.372 12-12c0-6.626-5.372-12-12-12ZM9 17H7V7H9Zm8 0H11V15h6Zm0-4H11V11h6Zm0-4H11V7h6Z"
+    },
+    {
+      "name": "JavaScript",
+      "path": "M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"
+    },
+    {
+      "name": "Tailwind CSS",
+      "path": "M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"
+    },
+    {
+      "name": "Cloudflare",
+      "path": "M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"
+    },
+    {
+      "name": "Git",
+      "path": "M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"
+    },
+    {
+      "name": "GitHub",
+      "path": "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+    },
+    {
+      "name": "Linux",
+      "path": "M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"
+    },
+    {
+      "name": "Bootstrap",
+      "path": "M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"
+    },
+    {
+      "name": "jQuery",
+      "path": "M1.525 5.87c-2.126 3.054-1.862 7.026-.237 10.269.037.079.078.154.118.229.023.052.049.1.077.15.013.027.031.056.047.082.026.052.054.102.081.152l.157.266c.03.049.057.097.09.146.056.094.12.187.178.281.026.04.05.078.079.117a6.368 6.368 0 00.31.445c.078.107.156.211.24.315.027.038.058.076.086.115l.22.269c.028.03.055.067.084.099.098.118.202.233.306.35l.005.006a3.134 3.134 0 00.425.44c.08.083.16.165.245.245l.101.097c.111.105.223.209.34.309.002 0 .003.002.005.003l.057.05c.102.089.205.178.31.26l.125.105c.085.068.174.133.26.2l.137.105c.093.07.192.139.287.207.035.025.07.05.106.073l.03.023.28.185.12.08c.148.094.294.184.44.272.041.02.084.044.123.068.108.062.22.125.329.183.06.034.122.063.184.094.075.042.153.083.234.125a.324.324 0 01.056.023c.033.015.064.031.096.047.12.06.245.118.375.175.024.01.05.02.076.034.144.063.289.123.438.182.034.01.07.027.105.04.135.051.274.103.411.152l.05.018c.154.052.305.102.46.15.036.01.073.023.111.033.16.048.314.105.474.137 10.273 1.872 13.258-6.177 13.258-6.177-2.508 3.266-6.958 4.127-11.174 3.169-.156-.036-.312-.086-.47-.132a13.539 13.539 0 01-.567-.182l-.062-.024c-.136-.046-.267-.097-.4-.148a1.615 1.615 0 00-.11-.04c-.148-.06-.29-.121-.433-.184-.031-.01-.057-.024-.088-.036a23.44 23.44 0 01-.362-.17 1.485 1.485 0 01-.106-.052c-.094-.044-.188-.095-.28-.143a3.947 3.947 0 01-.187-.096c-.114-.06-.227-.125-.34-.187-.034-.024-.073-.044-.112-.066a15.922 15.922 0 01-.439-.27 2.107 2.107 0 01-.118-.078 6.01 6.01 0 01-.312-.207c-.035-.023-.067-.048-.103-.073a9.553 9.553 0 01-.295-.212c-.042-.034-.087-.066-.132-.1-.088-.07-.177-.135-.265-.208l-.118-.095a10.593 10.593 0 01-.335-.28.258.258 0 00-.037-.031l-.347-.316-.1-.094c-.082-.084-.166-.164-.25-.246l-.098-.1a9.081 9.081 0 01-.309-.323l-.015-.016c-.106-.116-.21-.235-.313-.355-.027-.03-.053-.064-.08-.097l-.227-.277a21.275 21.275 0 01-.34-.449C2.152 11.79 1.306 7.384 3.177 3.771m4.943-.473c-1.54 2.211-1.454 5.169-.254 7.508a9.111 9.111 0 00.678 1.133c.23.33.484.721.793.988.107.122.223.24.344.36l.09.09c.114.11.232.217.35.325l.016.013a9.867 9.867 0 00.414.342c.034.023.063.05.096.073.14.108.282.212.428.316l.015.009c.062.045.128.086.198.13.028.018.06.042.09.06.106.068.21.132.318.197.017.007.032.016.048.023.09.055.188.108.282.157.033.02.065.035.1.054.066.033.132.068.197.102l.032.014c.135.067.273.129.408.19.034.014.063.025.092.039.111.048.224.094.336.137.05.017.097.037.144.052.102.038.21.073.31.108l.14.045c.147.045.295.104.449.13C22.164 17.206 24 11.098 24 11.098c-1.653 2.38-4.852 3.513-8.261 2.628a8.04 8.04 0 01-.449-.13c-.048-.014-.09-.029-.136-.043-.104-.036-.211-.07-.312-.109l-.144-.054c-.113-.045-.227-.087-.336-.135-.034-.015-.065-.025-.091-.04-.14-.063-.281-.125-.418-.192l-.206-.107-.119-.06a5.673 5.673 0 01-.265-.15.62.62 0 01-.062-.035c-.106-.066-.217-.13-.318-.198-.034-.019-.065-.042-.097-.062l-.208-.136c-.144-.1-.285-.208-.428-.313-.032-.029-.063-.053-.094-.079-1.499-1.178-2.681-2.79-3.242-4.613-.59-1.897-.46-4.023.56-5.75m4.292-.147c-.909 1.334-.996 2.99-.37 4.46.665 1.563 2.024 2.79 3.608 3.37.065.025.128.046.196.07l.088.027c.092.03.185.063.28.084 4.381.845 5.567-2.25 5.886-2.704-1.043 1.498-2.792 1.857-4.938 1.335a4.85 4.85 0 01-.516-.16 6.352 6.352 0 01-.618-.254 6.53 6.53 0 01-1.082-.66c-1.922-1.457-3.113-4.236-1.859-6.5"
+    },
+    {
+      "name": "Postman",
+      "path": "M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"
+    },
+    {
+      "name": "cPanel",
+      "path": "M4.586 9.346a.538.538 0 00-.34.113.561.561 0 00-.197.299L2.74 14.654h.922a.528.528 0 00.332-.113.561.561 0 00.2-.291l.968-3.604h.744a.677.677 0 01.317.077.703.703 0 01.24.199.732.732 0 01.129.281.65.65 0 01-.01.326.698.698 0 01-.676.526h-.385a.538.538 0 00-.337.113.561.561 0 00-.2.291l-.24.896h1.201a1.939 1.939 0 001.62-.867 1.988 1.988 0 00.265-.586l.027-.1a1.854 1.854 0 00.026-.907 1.973 1.973 0 00-1.031-1.34 1.875 1.875 0 00-.88-.21H4.587zm18.447 0a.401.401 0 00-.25.082.377.377 0 00-.14.217l-1.334 5.01a1.7 1.7 0 00.57-.096 1.806 1.806 0 00.496-.266 1.74 1.74 0 00.385-.408 1.648 1.648 0 00.234-.531l.996-3.696a.23.23 0 00-.045-.217.246.246 0 00-.2-.095h-.712zM8.381 10.643l-.133.503a.564.564 0 00-.006.26.544.544 0 00.1.221.552.552 0 00.185.154.53.53 0 00.252.06h2.157a.101.101 0 01.084.038.098.098 0 01.015.088l-.02.072-.324 1.201-.013.055a.172.172 0 01-.067.105.205.205 0 01-.127.04H9.178a.147.147 0 01-.12-.057.136.136 0 01-.027-.13c.022-.074.071-.112.147-.112h.808a.53.53 0 00.332-.112.564.564 0 00.2-.293l.132-.498H8.84a1.131 1.131 0 00-.38.065 1.152 1.152 0 00-.323.176 1.194 1.194 0 00-.256.271 1.052 1.052 0 00-.156.346l-.028.1a1.095 1.095 0 00-.013.533 1.203 1.203 0 00.212.464 1.141 1.141 0 00.918.453l2.157.006a.899.899 0 00.875-.67l.525-1.95a1.101 1.101 0 00.01-.514 1.114 1.114 0 00-.205-.444 1.149 1.149 0 00-.377-.312 1.048 1.048 0 00-.498-.12H8.38zm-6.397.01a1.924 1.924 0 00-.638.107 1.989 1.989 0 00-.553.295 1.962 1.962 0 00-.7 1.045l-.027.1a1.936 1.936 0 00-.023.905 1.955 1.955 0 00.361.786 1.986 1.986 0 00.668.554 1.875 1.875 0 00.88.21h.464l.266-.983a.23.23 0 00-.043-.215.239.239 0 00-.198-.096h-.423a.702.702 0 01-.319-.074.67.67 0 01-.24-.195.732.732 0 01-.127-.281.706.706 0 01.01-.34.73.73 0 01.256-.377.675.675 0 01.42-.14h.697a.538.538 0 00.338-.114.561.561 0 00.199-.297l.232-.89h-1.5zm11.08 0l-.982 3.689a.23.23 0 00.045.217.238.238 0 00.195.095h.711a.413.413 0 00.248-.08.363.363 0 00.143-.21l.644-2.41h.745a.678.678 0 01.318.075.708.708 0 01.238.2.735.735 0 01.129.28.65.65 0 01-.01.327l-.398 1.506a.243.243 0 00.24.312h.713a.403.403 0 00.244-.08.366.366 0 00.143-.213l.332-1.248a1.897 1.897 0 00.029-.908 1.955 1.955 0 00-.361-.79 1.987 1.987 0 00-.668-.554 1.889 1.889 0 00-.885-.209h-1.813zm5.793 0a1.458 1.458 0 00-.488.081 1.489 1.489 0 00-.752.58 1.493 1.493 0 00-.205.454l-.406 1.505a1.018 1.018 0 00-.016.508 1.139 1.139 0 00.205.446 1.095 1.095 0 00.377.312 1.071 1.071 0 00.498.115h2.502a.528.528 0 00.332-.113.561.561 0 00.2-.291l.21-.791h-2.748a.2.2 0 01-.191-.252l.299-1.127a.34.34 0 01.113-.162.281.281 0 01.18-.064h1.232a.153.153 0 01.147.193l-.026.1c-.022.075-.071.113-.146.113h-.81a.538.538 0 00-.339.111.526.526 0 00-.191.293l-.133.49h2.004a.887.887 0 00.547-.181.864.864 0 00.32-.483l.12-.45a1.11 1.11 0 00.013-.513 1.076 1.076 0 00-.203-.443 1.146 1.146 0 00-.375-.313 1.047 1.047 0 00-.498-.119h-1.772Z"
+    },
+    {
+      "name": "HTML5",
+      "path": "M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"
+    },
+    {
+      "name": "CSS",
+      "path": "M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "href": "mailto:sajjadahmadwaseer@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "https://wa.me/923435252754",
+      "icon": "whatsapp",
+      "newTab": true
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/sajjad-ahmad754",
+      "icon": "linkedin",
+      "newTab": true
+    }
+  ],
+  "resumeStats": [
+    {
+      "value": "5",
+      "label": "Years shipping"
+    },
+    {
+      "value": "5",
+      "label": "Companies"
+    },
+    {
+      "value": "16",
+      "label": "Live projects"
+    }
+  ],
+  "resumeSkills": [
+    {
+      "label": "WordPress",
+      "value": "Custom themes & plugins, WooCommerce, Easy Digital Downloads, membership & subscriptions, LearnDash, Tutor LMS, ACF, Elementor, custom post types, taxonomies, shortcodes, REST API"
+    },
+    {
+      "label": "Laravel & APIs",
+      "value": "Laravel applications, Eloquent ORM, RESTful APIs, third-party API integrations, Postman API testing"
+    },
+    {
+      "label": "AI tools",
+      "value": "Claude, ChatGPT, Gemini, Grok, DeepSeek, Cursor for coding, debugging & security review"
+    },
+    {
+      "label": "Backend",
+      "value": "PHP, MySQL, AJAX, payment gateway integrations"
+    },
+    {
+      "label": "Frontend",
+      "value": "HTML5, CSS3, JavaScript, Tailwind CSS, Bootstrap, responsive & cross-browser design"
+    },
+    {
+      "label": "Performance & Ops",
+      "value": "Domain & hosting management, site migrations, caching, database optimization, Cloudflare, DNS, SSL, cPanel, Linux, Git/GitHub deployments"
+    },
+    {
+      "label": "Security",
+      "value": "Hardening, vulnerability assessment, penetration testing (SQLi, XSS, access control), malware removal, 2FA, log analysis, incident response"
+    }
+  ],
+  "resumeExperience": [
+    {
+      "dates": "Feb 2026 – Present",
+      "role": "WordPress Developer – Web Application Security & Infrastructure",
+      "company": {
+        "name": "Proto IT Consultants",
+        "url": "https://protogroup.co/"
+      },
+      "location": "Pakistan",
+      "bullets": [
+        "Built and launched ChronoMate, a custom WordPress plugin for scheduling, time tracking and appointments with calendar integration and automated reminders.",
+        "Run security assessments and penetration tests on internal and client applications, finding and fixing SQLi, XSS, authentication and access-control flaws.",
+        "Harden WordPress sites with malware detection, brute-force protection, SSL and two-factor authentication.",
+        "Manage server deployment, hosting, DNS and Cloudflare setup, and Git-based release workflows.",
+        "Write security reports with risk ratings, proof-of-concept details and clear remediation steps."
+      ]
+    },
+    {
+      "dates": "Aug 2025 – Nov 2025",
+      "role": "WordPress Developer",
+      "company": {
+        "name": "Markloops",
+        "url": "https://markloops.com/"
+      },
+      "location": "Islamabad, Pakistan",
+      "bullets": [
+        "Developed custom plugins and responsive themes to client specifications.",
+        "Delivered LMS platforms on LearnDash and Tutor LMS, including course setup, student management and payment integration.",
+        "Integrated and customized WooCommerce for eCommerce and subscription-based websites.",
+        "Migrated sites across servers and hosts with full data integrity and minimal downtime.",
+        "Improved site speed through caching, database optimization and code fixes."
+      ]
+    },
+    {
+      "dates": "Nov 2023 – Aug 2025",
+      "role": "WordPress & Laravel Developer",
+      "company": {
+        "name": "The Right Software",
+        "url": "https://therightsw.com/"
+      },
+      "location": "Rawalpindi, Pakistan",
+      "bullets": [
+        "Built WooCommerce and Easy Digital Downloads payment gateway plugins.",
+        "Developed custom solutions, including an AI-based checkout tracking plugin.",
+        "Built and maintained Laravel web applications with optimized MySQL schemas (from Oct 2024).",
+        "Designed RESTful APIs for product search, cart management and quote requests, and integrated third-party APIs.",
+        "Implemented secure authentication and data validation, and ran regular testing and performance tuning."
+      ]
+    },
+    {
+      "dates": "Nov 2022 – Oct 2023",
+      "role": "Junior WordPress Developer",
+      "company": {
+        "name": "Hammani Tech (Pvt.) Ltd.",
+        "url": "https://hammanitech.com/"
+      },
+      "location": "Islamabad, Pakistan",
+      "bullets": [
+        "Built custom WordPress themes from scratch with HTML5, CSS3, JavaScript and PHP.",
+        "Created custom post types, taxonomies, shortcodes, widgets and page templates.",
+        "Supported performance, security and troubleshooting across client sites."
+      ]
+    },
+    {
+      "dates": "Apr 2022 – Sep 2022",
+      "role": "Junior WordPress Developer",
+      "company": {
+        "name": "EBridge",
+        "url": "https://ebridge.com.pk/"
+      },
+      "location": "Islamabad, Pakistan",
+      "bullets": [
+        "Contributed to commercial WooCommerce plugins: Sales Countdown Timer, Shop the Look Pro, and Guest Address Display.",
+        "Developed, tested and debugged plugin features following WordPress coding standards."
+      ]
+    },
+    {
+      "dates": "Jan 2022 – Mar 2022",
+      "role": "WordPress Developer Intern",
+      "company": {
+        "name": "EBridge",
+        "url": "https://ebridge.com.pk/"
+      },
+      "location": "Islamabad, Pakistan",
+      "bullets": [
+        "Built plugin features with CRUD operations and assisted senior developers with debugging."
+      ]
+    }
+  ],
+  "resumeAwards": [
+    {
+      "year": "2021",
+      "title": "NUML Open House, AI Showcase"
+    },
+    {
+      "year": "2019",
+      "title": "Certificate of Merit & Scholarship, APCOMS"
+    },
+    {
+      "year": "2017",
+      "title": "PEEF Merit Scholarship"
+    }
+  ],
+  "resumeLanguages": [
+    {
+      "name": "English",
+      "level": "Professional",
+      "note": "Oxford ELLT Level 7 · CEFR B2 · ID 896409"
+    },
+    {
+      "name": "Urdu",
+      "level": "Native"
+    }
+  ],
+  "resumeCerts": [
+    {
+      "year": "2026",
+      "title": "Artificial Intelligence using Python",
+      "issuer": "DigiSkills · ID PMSFQKHMK"
+    },
+    {
+      "year": "2026",
+      "title": "Shopify Development & Dropshipping",
+      "issuer": "DigiSkills · ID REMTGPMK5"
+    },
+    {
+      "year": "2021",
+      "title": "Amal Career-Prep Fellowship",
+      "issuer": "Amal Academy · Honours, batch 170"
+    },
+    {
+      "year": "2020",
+      "title": "SEO (Search Engine Optimization)",
+      "issuer": "DigiSkills · ID 6CMQR44PQ"
+    },
+    {
+      "year": "2020",
+      "title": "E-commerce Management",
+      "issuer": "DigiSkills · ID TEJKZD5PQ"
+    },
+    {
+      "year": "2020",
+      "title": "Digital Marketing",
+      "issuer": "DigiSkills · ID 8FG2BY7PQ"
+    },
+    {
+      "year": "2019",
+      "title": "Critical Thinking at University",
+      "issuer": "University of Leeds · FutureLearn"
+    },
+    {
+      "year": "2019",
+      "title": "WordPress",
+      "issuer": "DigiSkills · ID YZ2PGQMPQ"
+    }
+  ],
+  "contactChannels": [
+    {
+      "icon": "mail",
+      "label": "Email",
+      "value": "sajjadahmadwaseer@gmail.com",
+      "href": "mailto:sajjadahmadwaseer@gmail.com"
+    },
+    {
+      "icon": "chat",
+      "label": "WhatsApp",
+      "value": "+92 343 5252754",
+      "href": "https://wa.me/923435252754",
+      "external": true
+    },
+    {
+      "icon": "li",
+      "label": "LinkedIn",
+      "value": "sajjad-ahmad754",
+      "href": "https://www.linkedin.com/in/sajjad-ahmad754",
+      "external": true
+    },
+    {
+      "icon": "ph",
+      "label": "Phone",
+      "value": "Call during PKT hours",
+      "href": "tel:+923435252754"
+    }
+  ],
+  "meetingTypes": [
+    {
+      "name": "Intro call",
+      "minutes": 15,
+      "description": "A quick chat about your project and whether I am the right fit."
+    },
+    {
+      "name": "Project scoping",
+      "minutes": 30,
+      "description": "Walk through scope, timeline and budget for a new build or migration."
+    },
+    {
+      "name": "Technical consult",
+      "minutes": 45,
+      "description": "Code review, security check or planning for a tricky integration."
+    }
+  ],
+  "meetingFormats": [
+    {
+      "text": "Google Meet"
+    },
+    {
+      "text": "Zoom"
+    },
+    {
+      "text": "WhatsApp call"
+    }
+  ],
+  "projectTypes": [
+    {
+      "text": "WordPress build"
+    },
+    {
+      "text": "Plugin or WooCommerce"
+    },
+    {
+      "text": "Migration"
+    },
+    {
+      "text": "Security or Laravel"
+    },
+    {
+      "text": "Something else"
+    }
+  ],
+  "budgets": [
+    {
+      "label": "Not sure yet",
+      "value": ""
+    },
+    {
+      "label": "Under $1,000"
+    },
+    {
+      "label": "$1,000 – $3,000"
+    },
+    {
+      "label": "$3,000 – $8,000"
+    },
+    {
+      "label": "$8,000+"
+    }
+  ],
+  "settings": [
+    {
+      "key": "site",
+      "label": "Site details",
+      "value": {
+        "name": "Sajjad Ahmad",
+        "role": "WordPress & Laravel developer",
+        "city": "Islamabad, PK",
+        "timeZone": "Asia/Karachi",
+        "email": "sajjadahmadwaseer@gmail.com",
+        "phone": "+92 343 5252754",
+        "whatsapp": "https://wa.me/923435252754",
+        "linkedin": "https://www.linkedin.com/in/sajjad-ahmad754",
+        "resumePdf": "/Sajjad_Ahmad_Resume.pdf"
+      }
+    },
+    {
+      "key": "home",
+      "label": "Home page text",
+      "value": {
+        "intro": "I build WordPress and Laravel systems that stay up and stay secure.",
+        "name": {
+          "label": "Sajjad Ahmad, WordPress and Laravel developer",
+          "words": [
+            "Sajjad",
+            "Ahmad"
+          ]
+        },
+        "chips": [
+          {
+            "label": "Sites that hold up",
+            "className": "hxchip"
+          },
+          {
+            "label": "Plugins · WooCommerce · APIs",
+            "className": "hxchip hxchip2"
+          }
+        ],
+        "actions": [
+          {
+            "label": "Hire me",
+            "href": "/contact",
+            "className": "btn p hb1"
+          },
+          {
+            "label": "View résumé",
+            "href": "/resume",
+            "className": "btn hb2"
+          }
+        ],
+        "aiToolkit": {
+          "label": "AI tools I work with",
+          "kicker": "AI toolkit",
+          "text": "Faster builds and tighter security, with every line checked by hand."
+        },
+        "projectsEnd": {
+          "href": "/work",
+          "desc": "Sixteen live projects, mostly WordPress and WooCommerce, with Shopify and Laravel along the way."
+        },
+        "portrait": "https://res.cloudinary.com/d0sqko5n/image/upload/v1797037022/portfolio/images/sajjad-portrait.png"
+      }
+    },
+    {
+      "key": "heroes",
+      "label": "Page headers",
+      "value": {
+        "work": {
+          "kicker": "Index",
+          "label": "Selected work",
+          "title": "Work",
+          "chips": [
+            "Sites that hold up",
+            "Plugins · Migrations · Websites"
+          ],
+          "lead": "Sixteen projects from 2022 to 2026: WooCommerce plugins on the official marketplace, a magazine migration and websites for clients around the world.",
+          "band": [
+            "WooCommerce plugins",
+            "Platform migration",
+            "Client websites",
+            "2022 — 2025"
+          ]
+        },
+        "services": {
+          "kicker": "Index",
+          "label": "What I'm hired for",
+          "title": "Services",
+          "chips": [
+            "Built to be edited",
+            "Plugins · WooCommerce · APIs"
+          ],
+          "lead": "Most work lands in one of seven areas. Each one ends with something your team can run without me.",
+          "band": [
+            "WordPress builds",
+            "Plugins & WooCommerce",
+            "Migrations",
+            "Security & Laravel"
+          ]
+        },
+        "about": {
+          "kicker": "Index",
+          "label": "Developer, Islamabad",
+          "title": "About",
+          "chips": [
+            "Building since 2022",
+            "WordPress · WooCommerce · Laravel"
+          ],
+          "lead": "I build WordPress and Laravel systems that stay up and stay secure, for teams around the world.",
+          "band": [
+            "WordPress · WooCommerce",
+            "Laravel & APIs",
+            "Clients worldwide",
+            "Islamabad · GMT+5"
+          ]
+        },
+        "certifications": {
+          "kicker": "Index",
+          "label": "Training",
+          "title": "Certifications",
+          "chips": [
+            "Open any certificate",
+            "DigiSkills · Amal · Leeds"
+          ],
+          "lead": "Programs and courses completed alongside client work, from WordPress and SEO to AI with Python. Open each certificate, or check a DigiSkills ID at digiskills.pk/verify.",
+          "band": [
+            "WordPress & Shopify",
+            "SEO & e-commerce",
+            "AI using Python",
+            "English · CEFR B2"
+          ]
+        },
+        "contact": {
+          "kicker": "Index",
+          "label": "Book a call",
+          "title": "Contact",
+          "chips": [
+            "Reply within 24 hours",
+            "Islamabad · GMT+5"
+          ],
+          "lead": "Pick a time that suits you, or reach me directly. Either way you will hear back within 24 hours.",
+          "band": [
+            "Pick a meeting",
+            "Choose a time",
+            "Share the details",
+            "Get a confirmation"
+          ]
+        },
+        "resume": {
+          "kicker": "Index",
+          "label": "Read it first",
+          "title": "Résumé",
+          "chips": [
+            "WordPress · Laravel",
+            "5 years shipping"
+          ],
+          "lead": "Roles, skills, education and awards in one document. Read it here, then download the same design as a PDF.",
+          "band": [
+            "5 years shipping",
+            "5 companies",
+            "16 live projects",
+            "GMT+5"
+          ]
+        }
+      }
+    },
+    {
+      "key": "resume",
+      "label": "Résumé document",
+      "value": {
+        "file": {
+          "name": "Sajjad_Ahmad_Resume.pdf",
+          "meta": "2 pages · A4 · 2026 edition",
+          "cue": "Résumé starts here"
+        },
+        "header": {
+          "brand": [
+            "Portfolio",
+            "Est. 2022"
+          ],
+          "docLabel": "Résumé · 2026 · No. 01",
+          "firstName": "Sajjad",
+          "lastName": "Ahmad",
+          "stampText": "WORDPRESS · LARAVEL · SECURITY · ISLAMABAD · EST. 2022 ·",
+          "role": "WordPress & Laravel Developer",
+          "roleFocus": "Web Application Security",
+          "location": "Islamabad, Pakistan",
+          "email": "sajjadahmadwaseer@gmail.com",
+          "phone": "+92 343 5252754",
+          "phoneHref": "tel:+923435252754",
+          "linkedinHref": "https://linkedin.com/in/sajjad-ahmad754",
+          "linkedinLabel": "linkedin.com/in/sajjad-ahmad754",
+          "availability": "Open to remote work across all time zones"
+        },
+        "profile": "WordPress and Laravel Developer with 5 years of experience building, customizing and maintaining websites and web applications for international and local clients. Specializes in custom WordPress theme and plugin development, WooCommerce and membership/subscription sites, LMS platforms, and complex migrations from custom platforms to WordPress. Brings a security-first approach from hands-on penetration testing and hardening work, plus solid backend skills in Laravel, PHP, MySQL and REST APIs.",
+        "education": {
+          "degree": "BS Computer Science (Honours)",
+          "school": "University of Engineering & Technology (UET), Taxila",
+          "grade": "CGPA 3.42 / 4.00",
+          "dates": "2018 – 2022"
+        },
+        "certVerify": {
+          "href": "https://digiskills.pk/verify",
+          "heading": "Verify IDs at digiskills.pk/verify",
+          "label": "digiskills.pk/verify",
+          "note": "DigiSkills Training Program by Virtual University & Ignite, Ministry of IT & Telecom. Verify any ID at "
+        },
+        "footer": "Sajjad Ahmad — Portfolio"
+      }
+    },
+    {
+      "key": "contact",
+      "label": "Booking settings",
+      "value": {
+        "booking": {
+          "to": "sajjadahmadwaseer@gmail.com",
+          "wa": "923435252754",
+          "tzOffset": 5,
+          "open": 10,
+          "close": 20,
+          "aheadDays": 42,
+          "leadHours": 12
+        },
+        "steps": [
+          "Meeting",
+          "Date & time",
+          "Details",
+          "Confirm"
+        ]
+      }
+    },
+    {
+      "key": "certifications",
+      "label": "Certifications page",
+      "value": {
+        "verifyUrl": "https://digiskills.pk/verify"
+      }
     }
   ]
 }

@@ -30,6 +30,10 @@ const schema = z.object({
   ADMIN_URL: z.preprocess(withScheme, z.url()).default("http://localhost:3200"),
   SITE_URL: z.string().default("http://localhost:3100"),
   REVALIDATE_SECRET: z.string().optional(),
+  CLOUDINARY_CLOUD_NAME: z.string().optional(),
+  CLOUDINARY_API_KEY: z.string().optional(),
+  CLOUDINARY_API_SECRET: z.string().optional(),
+  CLOUDINARY_FOLDER: z.string().default("portfolio"),
 });
 
 /* blank values ("NAME=" with nothing after it) count as not set, so defaults apply */
@@ -81,7 +85,15 @@ export const env = {
   adminUrl: e.ADMIN_URL.replace(/\/+$/, ""),
   siteUrls: list(e.SITE_URL).map((s) => (withScheme(s) as string).replace(/\/+$/, "")),
   revalidateSecret: blank(e.REVALIDATE_SECRET),
+  cloudinary: {
+    cloudName: blank(e.CLOUDINARY_CLOUD_NAME),
+    apiKey: blank(e.CLOUDINARY_API_KEY),
+    apiSecret: blank(e.CLOUDINARY_API_SECRET),
+    /* every upload goes under this folder in your Cloudinary media library */
+    folder: e.CLOUDINARY_FOLDER.replace(/^\/+|\/+$/g, "") || "portfolio",
+  },
 } as const;
 
 export const mailEnabled = Boolean(env.mail.user && env.mail.pass && env.mail.to);
+export const mediaEnabled = Boolean(env.cloudinary.cloudName && env.cloudinary.apiKey && env.cloudinary.apiSecret);
 export const authEnabled = Boolean(env.jwtSecret && env.jwtSecret.length >= 32 && env.adminEmails.length);

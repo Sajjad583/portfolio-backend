@@ -1,7 +1,7 @@
 import { Router } from "express";
 import mongoose from "mongoose";
 import { lastDbError } from "../config/db.js";
-import { authEnabled, configProblems, mailEnabled } from "../config/env.js";
+import { authEnabled, mediaEnabled, configProblems, mailEnabled } from "../config/env.js";
 import { adminRoutes } from "./admin.routes.js";
 import { authRoutes } from "./auth.routes.js";
 import { publicRoutes } from "./public.routes.js";
@@ -16,6 +16,7 @@ api.get("/health", (_req, res) => {
     dbError: db === "up" ? undefined : (lastDbError ?? undefined),
     mail: mailEnabled,
     auth: authEnabled,
+    media: mediaEnabled,
     /* names only (never values) of environment variables that were invalid and fell back to defaults */
     invalidSettings: configProblems.length ? configProblems : undefined,
   });
