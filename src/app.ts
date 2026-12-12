@@ -57,8 +57,9 @@ export function createApp() {
     try {
       await connectDb();
     } catch (err) {
-      /* /api/health still answers (and shows the reason); every other route returns a JSON 500 */
-      if (req.path !== "/health") throw err;
+      /* /api/health still answers (and shows the reason), and the contact form still emails the request;
+         every other route returns a JSON 500 */
+      if (req.path !== "/health" && !(req.method === "POST" && req.path === "/contact")) throw err;
     }
     next();
   }, api);

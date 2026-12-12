@@ -16,12 +16,17 @@ function getTransporter() {
 
 export type MailResult = { status: "sent" | "failed" | "skipped"; error?: string };
 
-export async function sendMail(opts: { subject: string; text: string; html: string; replyTo?: string }): Promise<MailResult> {
+/**
+ * Sends to MAIL_TO from the Gmail account in APP_USER. Gmail only lets that account be the sender address, so a
+ * visitor appears as the sender NAME ("Jane Doe via Portfolio") and their email is the Reply-To: pressing Reply in
+ * your inbox answers the visitor directly.
+ */
+export async function sendMail(opts: { subject: string; text: string; html: string; replyTo?: string; fromName?: string }): Promise<MailResult> {
   const t = getTransporter();
   if (!t) return { status: "skipped", error: "Mail is not configured (APP_USER / APP_PASSWORD)" };
   try {
     await t.sendMail({
-      from: { name: "Portfolio", address: env.mail.user! },
+      from: { name: opts.fromName ? `${opts.fromName.replace(/["<>\r\n]/g, "").slice(0, 60)} via Portfolio` : "Portfolio", address: env.mail.user! },
       to: env.mail.to,
       replyTo: opts.replyTo,
       subject: opts.subject,
